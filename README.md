@@ -65,3 +65,29 @@ Atuei na identificação do problema, definição dos requisitos, estruturação
 ### 9. Observação
 
 Projeto apresentado em formato de estudo de caso, com informações institucionais e dados operacionais preservados. O sistema original é de uso interno e não possui acesso público.
+
+## DEMONSTRAÇÃO VISUAL
+
+### 1. ORIENTAÇÕES E FLUXO DE ENVIO
+
+![Orientações e fluxo](imagens/01_orientacoes_fluxo.png)
+
+### 2. ENVIO DE DOCUMENTOS
+
+![Envio de documentos](imagens/02_envio_documentos.png)
+
+### 3. CONSULTA E ACOMPANHAMENTO DAS ENTREGAS
+
+![Consulta de entregas](imagens/03_consulta_entregas.png)
+
+### 4. MODELOS PARA PREENCHIMENTO
+
+![Modelos para preenchimento](imagens/04_modelos_documentos.png)
+
+### 5. ADMINISTRAÇÃO DE UNIDADES
+
+![Administração de unidades](imagens/05_administracao_unidades.png)
+
+### 6. LEMBRETES AUTOMÁTICOS
+
+![Lembretes automáticos](imagens/06_administracao_lembretes.png)
