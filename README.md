@@ -30,7 +30,20 @@ A solução substituiu o fluxo descentralizado de e-mails por um processo digita
 - **Lembretes programados:** envio automático de mensagens para abertura de prazo e alerta de encerramento, com identificação de unidades que ainda possuem pendências.
 - **Painel administrativo:** gerenciamento de unidades, contatos, administradores, parâmetros e configurações das notificações.
 
-## 5. TECNOLOGIAS UTILIZADAS
+## 5. RESULTADOS E BENEFÍCIOS
+
+A implantação da aplicação proporcionou melhorias no fluxo de recebimento e acompanhamento dos documentos:
+
+- Centralização dos envios em um único ambiente digital.
+- Redução da dependência de e-mails e controles manuais.
+- Maior agilidade na identificação de documentos recebidos e pendências.
+- Padronização dos arquivos e da estrutura de armazenamento.
+- Facilidade de localização e recuperação dos documentos por unidade, tipo e competência.
+- Redução de retrabalho decorrente de envios duplicados e documentos desorganizados.
+- Automatização das confirmações de recebimento e dos lembretes de prazo.
+- Maior rastreabilidade das movimentações e previsibilidade do processo.
+
+## 6. TECNOLOGIAS UTILIZADAS
 
 - Google Apps Script — lógica de back-end e integração com serviços Google.
 - JavaScript — lógica de programação e interatividade da aplicação.
@@ -40,7 +53,7 @@ A solução substituiu o fluxo descentralizado de e-mails por um processo digita
 - Google Drive — armazenamento e organização dos documentos.
 - Google Workspace — integração com serviços de e-mail e arquivos.
 
-## 6. ARQUITETURA E INTEGRAÇÃO
+## 7. ARQUITETURA E INTEGRAÇÃO
 
 A aplicação utiliza uma arquitetura Web integrada aos serviços do Google Workspace.
 
@@ -50,7 +63,7 @@ O Google Sheets mantém os registros e dados de controle, enquanto o Google Driv
 
 A interface, desenvolvida em HTML, CSS e JavaScript, permite a interação dos usuários com as funcionalidades do sistema e a execução dos processos de forma integrada.
 
-## 7. COMPETÊNCIAS APLICADAS
+## 8. COMPETÊNCIAS APLICADAS
 
 - Levantamento e análise de requisitos.
 - Mapeamento e automação de processos.
@@ -62,7 +75,7 @@ A interface, desenvolvida em HTML, CSS e JavaScript, permite a interação dos u
 - Validação de dados e regras de negócio.
 - Resolução de problemas e melhoria contínua.
 
-## 8. PARTICIPAÇÃO NO DESENVOLVIMENTO
+## 9. PARTICIPAÇÃO NO DESENVOLVIMENTO
 
 Atuei na identificação do problema, análise do processo existente, definição dos requisitos, estruturação do fluxo operacional e especificação das funcionalidades.
 
@@ -70,7 +83,7 @@ Também participei da construção da solução, realizando testes, validações
 
 Utilizei ferramentas de inteligência artificial como apoio ao desenvolvimento e à construção do código, participando da análise, orientação, revisão e validação das funcionalidades implementadas.
 
-## 9. DEMONSTRAÇÃO VISUAL
+## 10. DEMONSTRAÇÃO VISUAL
 
 As imagens abaixo apresentam algumas das principais funcionalidades da aplicação. Os dados e identificações operacionais foram anonimizados para preservar as informações institucionais.
 
@@ -110,7 +123,7 @@ Configuração de notificações programadas, mensagens e prazos de envio.
 
 ![Lembretes automáticos](imagens/06_administracao_lembretes.png)
 
-## 10. OBSERVAÇÕES
+## 11. OBSERVAÇÕES
 
 Projeto desenvolvido para atender a uma necessidade real de gestão administrativa na Secretaria Municipal da Saúde de Ribeirão Preto.
 
