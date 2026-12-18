@@ -1,93 +1,117 @@
-# Sistema de Gestão Documental e Automação de Processos
+# SISTEMA DE GESTÃO DOCUMENTAL E AUTOMAÇÃO DE PROCESSOS
 
-## Aplicação Web para digitalização e controle de processos administrativos
+**Aplicação Web para digitalização, organização e acompanhamento de processos administrativos.**
 
-### 1. Contexto e problema
+## 1. CONTEXTO E PROBLEMA
 
-Este projeto surgiu da identificação de dificuldades no processo de recebimento e acompanhamento mensal de documentos enviados por múltiplas unidades administrativas.
+O projeto surgiu da identificação de dificuldades no processo mensal de recebimento e acompanhamento de documentos enviados por diversas unidades administrativas.
 
-O procedimento anterior era realizado por e-mails, o que dificultava a organização dos arquivos, o controle das entregas, a identificação de pendências e a padronização das informações.
+Anteriormente, os documentos eram encaminhados por e-mail, o que gerava dificuldades para organizar arquivos, controlar entregas, identificar pendências, padronizar informações e acompanhar os prazos.
 
-### 2. Objetivo
+## 2. OBJETIVO
 
-Desenvolver uma aplicação Web capaz de centralizar e automatizar o fluxo de recebimento, armazenamento e acompanhamento de documentos, proporcionando maior organização, rastreabilidade e eficiência operacional.
+Desenvolver uma solução Web para centralizar e automatizar o recebimento, armazenamento e acompanhamento dos documentos, proporcionando maior organização, rastreabilidade, padronização e eficiência operacional.
 
-### 3. Solução desenvolvida
+## 3. SOLUÇÃO DESENVOLVIDA
 
-Foi criada uma aplicação Web com interface para envio de documentos, consulta de entregas, disponibilização de modelos padronizados e painel administrativo.
+Foi desenvolvida uma aplicação Web integrada ao Google Workspace, com interface para envio de documentos, consulta de entregas, disponibilização de modelos padronizados e painel administrativo.
 
-### 4. Principais funcionalidades
+A solução substituiu o fluxo descentralizado de e-mails por um processo digital integrado, com validações, armazenamento automatizado, notificações e acompanhamento das entregas.
 
-- Envio digital de documentos com validação de formatos e regras de negócio.
-- Organização automática de arquivos por categoria e período de referência.
-- Registro de informações e histórico das submissões.
-- Painel de acompanhamento de entregas e pendências.
-- Geração automática de comprovantes e notificações por e-mail.
-- Rotinas programadas de lembretes e identificação de pendências.
-- Administração de cadastros, parâmetros e permissões.
-- Tratamento de reenvios e substituição de documentos.
-- **Armazenamento e organização automatizada:** os documentos enviados são armazenados no Google Drive, em pastas individualizadas por tipo de documento e mês de referência. Os arquivos são renomeados automaticamente, seguindo um padrão que identifica o local de origem e a competência, garantindo organização, padronização e facilidade de localização.
-- **Notificações automáticas por e-mail:** após cada envio, o sistema encaminha uma confirmação ao responsável pela submissão e uma notificação à chefia do RH, informando o recebimento de um novo documento e facilitando o acompanhamento das movimentações.
-- **Controle de duplicidade e substituição de arquivos:** antes de concluir um novo envio, o sistema verifica se a unidade já possui um documento registrado para o mesmo tipo e mês de referência. Caso exista um arquivo anterior, apresenta ao usuário a opção de manter o documento existente ou substituí-lo pelo novo. Na substituição, o arquivo anterior é encaminhado à lixeira do Google Drive e o registro é atualizado, evitando duplicidades e mantendo a organização documental.
+## 4. PRINCIPAIS FUNCIONALIDADES
 
-### 5. Tecnologias utilizadas
+- **Envio digital de documentos:** formulário com identificação da unidade, mês de referência e responsável pelo envio, incluindo validação dos formatos e das regras de negócio.
+- **Armazenamento automatizado:** organização dos documentos no Google Drive em pastas individualizadas por tipo de documento e mês de referência. Os arquivos são renomeados automaticamente, utilizando o nome do local e a competência.
+- **Controle de duplicidade:** verificação de documentos já enviados para a mesma unidade, tipo e competência. Quando existe um arquivo anterior, o sistema permite manter o documento existente ou substituí-lo pelo novo.
+- **Atualização de documentos:** na substituição, o arquivo anterior é encaminhado à lixeira do Google Drive e o registro correspondente é atualizado.
+- **Notificações automáticas:** envio de e-mail de confirmação ao responsável pela submissão e notificação à chefia do RH sobre o recebimento de novos documentos.
+- **Acompanhamento de entregas:** painel de consulta por competência e unidade, permitindo visualizar documentos recebidos e identificar pendências.
+- **Modelos padronizados:** disponibilização de documentos oficiais para preenchimento e download.
+- **Lembretes programados:** envio automático de mensagens para abertura de prazo e alerta de encerramento, com identificação de unidades que ainda possuem pendências.
+- **Painel administrativo:** gerenciamento de unidades, contatos, administradores, parâmetros e configurações das notificações.
 
-- Google Apps Script (JavaScript)
-- JavaScript
-- HTML5
-- CSS3
-- Google Sheets
-- Google Drive
+## 5. TECNOLOGIAS UTILIZADAS
 
-### 6. Arquitetura e integração
+- Google Apps Script — lógica de back-end e integração com serviços Google.
+- JavaScript — lógica de programação e interatividade da aplicação.
+- HTML5 — estrutura da interface.
+- CSS3 — estilização e responsividade.
+- Google Sheets — armazenamento e gerenciamento dos registros.
+- Google Drive — armazenamento e organização dos documentos.
+- Google Workspace — integração com serviços de e-mail e arquivos.
 
-A aplicação utiliza Google Apps Script como ambiente de execução do back-end, com interface desenvolvida em HTML, CSS e JavaScript.
+## 6. ARQUITETURA E INTEGRAÇÃO
 
-O Google Sheets é utilizado para estruturar e registrar informações, enquanto o Google Drive realiza o armazenamento organizado dos documentos.
+A aplicação utiliza uma arquitetura Web integrada aos serviços do Google Workspace.
 
-A comunicação entre a interface e o back-end permite processar os envios, validar informações e executar operações de forma integrada aos serviços do Google Workspace.
+O Google Apps Script executa as operações de back-end e realiza a comunicação entre a interface e os serviços utilizados.
 
-### 7. Competências aplicadas
+O Google Sheets mantém os registros e dados de controle, enquanto o Google Drive armazena os documentos enviados em uma estrutura organizada por categoria e competência.
+
+A interface, desenvolvida em HTML, CSS e JavaScript, permite a interação dos usuários com as funcionalidades do sistema e a execução dos processos de forma integrada.
+
+## 7. COMPETÊNCIAS APLICADAS
 
 - Levantamento e análise de requisitos.
-- Mapeamento e melhoria de processos.
+- Mapeamento e automação de processos.
 - Lógica de programação.
 - Desenvolvimento de aplicações Web.
 - Organização e estruturação de dados.
-- Integração entre serviços e sistemas.
-- Automação de tarefas e notificações.
+- Integração entre sistemas e serviços.
+- Automatização de tarefas e notificações.
+- Validação de dados e regras de negócio.
 - Resolução de problemas e melhoria contínua.
 
-### 8. Participação no desenvolvimento
+## 8. PARTICIPAÇÃO NO DESENVOLVIMENTO
 
-Atuei na identificação do problema, definição dos requisitos, estruturação do fluxo operacional, especificação das funcionalidades, acompanhamento do desenvolvimento, testes e ajustes da solução, utilizando ferramentas de inteligência artificial como apoio à construção do código.
+Atuei na identificação do problema, análise do processo existente, definição dos requisitos, estruturação do fluxo operacional e especificação das funcionalidades.
 
-### 9. Observação
+Também participei da construção da solução, realizando testes, validações e ajustes para adequação às necessidades operacionais.
 
-Projeto apresentado em formato de estudo de caso, com informações institucionais e dados operacionais preservados. O sistema original é de uso interno e não possui acesso público.
+Utilizei ferramentas de inteligência artificial como apoio ao desenvolvimento e à construção do código, participando da análise, orientação, revisão e validação das funcionalidades implementadas.
 
-## DEMONSTRAÇÃO VISUAL
+## 9. DEMONSTRAÇÃO VISUAL
 
-### 1. ORIENTAÇÕES E FLUXO DE ENVIO
+As imagens abaixo apresentam algumas das principais funcionalidades da aplicação. Os dados e identificações operacionais foram anonimizados para preservar as informações institucionais.
+
+### 01. ORIENTAÇÕES E FLUXO DE ENVIO
+
+Apresentação das instruções, responsabilidades e prazos para encaminhamento dos documentos.
 
 ![Orientações e fluxo](imagens/01_orientacoes_fluxo.png)
 
-### 2. ENVIO DE DOCUMENTOS
+### 02. ENVIO DE DOCUMENTOS
+
+Interface de envio com identificação da unidade, competência, responsável e anexação dos documentos.
 
 ![Envio de documentos](imagens/02_envio_documentos.png)
 
-### 3. CONSULTA E ACOMPANHAMENTO DAS ENTREGAS
+### 03. CONSULTA E ACOMPANHAMENTO DAS ENTREGAS
+
+Painel de acompanhamento dos documentos recebidos, com consulta por competência e unidade.
 
 ![Consulta de entregas](imagens/03_consulta_entregas.png)
 
-### 4. MODELOS PARA PREENCHIMENTO
+### 04. MODELOS PARA PREENCHIMENTO
+
+Repositório de modelos padronizados disponíveis para consulta e download.
 
 ![Modelos para preenchimento](imagens/04_modelos_documentos.png)
 
-### 5. ADMINISTRAÇÃO DE UNIDADES
+### 05. ADMINISTRAÇÃO DE UNIDADES
+
+Painel de gerenciamento dos locais participantes do processo.
 
 ![Administração de unidades](imagens/05_administracao_unidades.png)
 
-### 6. LEMBRETES AUTOMÁTICOS
+### 06. LEMBRETES AUTOMÁTICOS
+
+Configuração de notificações programadas, mensagens e prazos de envio.
 
 ![Lembretes automáticos](imagens/06_administracao_lembretes.png)
+
+## 10. OBSERVAÇÕES
+
+Projeto desenvolvido para atender a uma necessidade real de gestão administrativa na Secretaria Municipal da Saúde de Ribeirão Preto.
+
+A aplicação original é de uso interno e não possui acesso público. Este repositório apresenta o projeto em formato de estudo de caso, com imagens demonstrativas e informações operacionais anonimizadas.
