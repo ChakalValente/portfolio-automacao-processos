@@ -1,2 +1,64 @@
-# portfolio-automacao-processos
-Portfólio de projetos em tecnologia, automação de processos e análise de dados.
+# Sistema de Automação e Gestão de Documentos
+
+## Aplicação Web para digitalização e controle de processos administrativos
+
+### 1. Contexto e problema
+
+Este projeto surgiu da identificação de dificuldades no processo de recebimento e acompanhamento mensal de documentos enviados por múltiplas unidades administrativas.
+
+O procedimento anterior era realizado por e-mails, o que dificultava a organização dos arquivos, o controle das entregas, a identificação de pendências e a padronização das informações.
+
+### 2. Objetivo
+
+Desenvolver uma aplicação Web capaz de centralizar e automatizar o fluxo de recebimento, armazenamento e acompanhamento de documentos, proporcionando maior organização, rastreabilidade e eficiência operacional.
+
+### 3. Solução desenvolvida
+
+Foi criada uma aplicação Web com interface para envio de documentos, consulta de entregas, disponibilização de modelos padronizados e painel administrativo.
+
+### 4. Principais funcionalidades
+
+- Envio digital de documentos com validação de formatos e regras de negócio.
+- Organização automática de arquivos por categoria e período de referência.
+- Registro de informações e histórico das submissões.
+- Painel de acompanhamento de entregas e pendências.
+- Geração automática de comprovantes e notificações por e-mail.
+- Rotinas programadas de lembretes e identificação de pendências.
+- Administração de cadastros, parâmetros e permissões.
+- Tratamento de reenvios e substituição de documentos.
+
+### 5. Tecnologias utilizadas
+
+- Google Apps Script (JavaScript)
+- JavaScript
+- HTML5
+- CSS3
+- Google Sheets
+- Google Drive
+
+### 6. Arquitetura e integração
+
+A aplicação utiliza Google Apps Script como ambiente de execução do back-end, com interface desenvolvida em HTML, CSS e JavaScript.
+
+O Google Sheets é utilizado para estruturar e registrar informações, enquanto o Google Drive realiza o armazenamento organizado dos documentos.
+
+A comunicação entre a interface e o back-end permite processar os envios, validar informações e executar operações de forma integrada aos serviços do Google Workspace.
+
+### 7. Competências aplicadas
+
+- Levantamento e análise de requisitos.
+- Mapeamento e melhoria de processos.
+- Lógica de programação.
+- Desenvolvimento de aplicações Web.
+- Organização e estruturação de dados.
+- Integração entre serviços e sistemas.
+- Automação de tarefas e notificações.
+- Resolução de problemas e melhoria contínua.
+
+### 8. Participação no desenvolvimento
+
+Atuei na identificação do problema, definição dos requisitos, estruturação do fluxo operacional, especificação das funcionalidades, acompanhamento do desenvolvimento, testes e ajustes da solução, utilizando ferramentas de inteligência artificial como apoio à construção do código.
+
+### 9. Observação
+
+Projeto apresentado em formato de estudo de caso, com informações institucionais e dados operacionais preservados. O sistema original é de uso interno e não possui acesso público.
