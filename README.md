@@ -26,6 +26,9 @@ Foi criada uma aplicação Web com interface para envio de documentos, consulta 
 - Rotinas programadas de lembretes e identificação de pendências.
 - Administração de cadastros, parâmetros e permissões.
 - Tratamento de reenvios e substituição de documentos.
+- **Armazenamento e organização automatizada:** os documentos enviados são armazenados no Google Drive, em pastas individualizadas por tipo de documento e mês de referência. Os arquivos são renomeados automaticamente, seguindo um padrão que identifica o local de origem e a competência, garantindo organização, padronização e facilidade de localização.
+- **Notificações automáticas por e-mail:** após cada envio, o sistema encaminha uma confirmação ao responsável pela submissão e uma notificação à chefia do RH, informando o recebimento de um novo documento e facilitando o acompanhamento das movimentações.
+- **Controle de duplicidade e substituição de arquivos:** antes de concluir um novo envio, o sistema verifica se a unidade já possui um documento registrado para o mesmo tipo e mês de referência. Caso exista um arquivo anterior, apresenta ao usuário a opção de manter o documento existente ou substituí-lo pelo novo. Na substituição, o arquivo anterior é encaminhado à lixeira do Google Drive e o registro é atualizado, evitando duplicidades e mantendo a organização documental.
 
 ### 5. Tecnologias utilizadas
 
