@@ -1,4 +1,4 @@
-# Sistema de Automação e Gestão de Documentos
+# Sistema de Gestão Documental e Automação de Processos
 
 ## Aplicação Web para digitalização e controle de processos administrativos
 
